@@ -1,0 +1,12 @@
+[
+  {
+    "ticketId": "HST-101",
+    "hostel": "BH-1",
+    "room_number": "207",
+    "issue_category": "Electrical",
+    "urgency": "High",
+    "description": "Fan is not working in room 207.",
+    "status": "Open",
+    "createdAt": "2026-12-16T08:46:39.612Z"
+  }
+]
